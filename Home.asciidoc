@@ -5,3 +5,5 @@ If you are only interested in stable releases, then please email SCL caltech.edu
 = Links
 
 * [[documentation/manual snapshot|http://www.cds.caltech.edu/~slivings/off-site/BatStack_man.pdf]] (build date is on title page).
+* [["basics of Radiance" screencast|http://www.cds.caltech.edu/~slivings/off-site/basics_of_Radiance.mov]]
+* [[snapshot of repository|http://www.cds.caltech.edu/~slivings/off-site/BatStack-SNAPSHOT-20110214-0211.zip]] (Provided as an unsupported convenience. _It may be out-of-date!_)
