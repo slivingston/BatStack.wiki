@@ -2,7 +2,7 @@ The BatStack project is currently in a *pre-alpha* state!
 
 If you are only interested in stable releases, then please email slivingston caltech.edu (Scott Livingston) to be notified when the first stable release happens.
 
-= Links
+# Links
 
 * [[documentation/manual snapshot|http://www.cds.caltech.edu/~slivings/off-site/BatStack_man.pdf]] (build date is on title page).
 * [["basics of Radiance" screencast|http://www.cds.caltech.edu/~slivings/off-site/basics_of_Radiance.mkv]]
